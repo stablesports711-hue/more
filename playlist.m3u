@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 group-title="Football",SERIE BKT AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=320ecc1d791469aa3285967494309d62:b6ee72c9bab0fc30444e615f55a616c9
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
+#EXTINF:-1 group-title="Football",BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#EXTINF:-1 group-title="Football",SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
