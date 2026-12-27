@@ -3,6 +3,7 @@
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e",
+    "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yfhdxo5ocm/out/v1/bced38cde96f4fc19aed3a26d1136155/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=56e7286442ecb2278c152c1ecbbaf8e8:61bb7a953b8a8616dcd0d516a5bb01eb",
     "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/b76mmnb1hm/out/v1/5f400128218c4a179c2cf42df298d713/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=ae7e23b73174d7390818035b78213033:d7d71cd734c0e9ac60a77f30950ced5c",
@@ -16,6 +17,7 @@
     "aq 2",
     "aq 3",
     "aq 4",
+    "aq 5",
     "bein sports aq",
     "lab it aq",
     "paramount+ aq",
@@ -28,7 +30,7 @@
     "bein sports aq": 1,
     "sportdigital fussball aq": 1,
     "paramount+ aq": 1,
-    "aq": 4,
+    "aq": 5,
     "lab it aq": 1,
     "sky mix de aq": 1
   }
