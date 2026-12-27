@@ -13,7 +13,7 @@ OUTPUT_M3U = "playlist.m3u"
 STATE_FILE = "seen_state.json"
 
 EXCLUDE_KEYWORDS = ["willow", "hd server", "sd server"]
-GROUP_KEYWORDS = ["cricket", "football", "ক্রিকেট", "ফুটবল"]
+GROUP_KEYWORDS = ["cricket", "football", "Darts", "ফুটবল"]
 
 
 def load_state():
