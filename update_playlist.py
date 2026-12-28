@@ -91,20 +91,32 @@ def has_mpd_and_key(url, kodiprops):
 def clean_channel_name(raw_name):
     name = re.sub(r"\s+", " ", raw_name).strip()
 
+    # "South Africa vs England - FANCODE - AQ" -> "FANCODE AQ"
     # "Modena vs Palermo - SERIE BKT AQ" -> "SERIE BKT AQ"
-    if " - " in name:
-        parts = name.rsplit(" - ", 1)
-        left, right = parts[0].strip(), parts[1].strip()
-        if re.search(r"\bvs\.?\b", left, flags=re.IGNORECASE):
-            name = right
+    parts = [p.strip() for p in re.split(r"\s+[-–|:]\s*", name) if p.strip()]
 
-    # Fallback for "vs" before league/tag
-    if re.search(r"\bvs\.?\b", name, flags=re.IGNORECASE):
-        m = re.search(r"[-–|:]\s*([^-–|:]+)$", name)
-        if m:
-            name = m.group(1).strip()
+    if len(parts) >= 2:
+        if re.search(r"\bvs\.?\b", parts[0], flags=re.IGNORECASE):
+            parts = parts[1:]
 
-    return re.sub(r"\s+", " ", name).strip()
+        if len(parts) >= 2 and parts[-1].upper() == "AQ":
+            name = f"{parts[-2]} AQ"
+        else:
+            name = " ".join(parts)
+
+    name = re.sub(r"\s+", " ", name).strip()
+
+    # কোনোভাবেই নাম শুধু "AQ" হতে পারবে না
+    if name.upper() == "AQ":
+        fallback = re.sub(r"\s*[-–|:]\s*", " ", raw_name).strip()
+        return re.sub(r"\s+", " ", fallback)
+
+    return name
+
+
+def extract_group_title(extinf_line):
+    m = re.search(r'group-title="([^"]*)"', extinf_line, flags=re.IGNORECASE)
+    return m.group(1).strip() if m else ""
 
 
 def parse_m3u_blocks(content):
@@ -128,8 +140,10 @@ def parse_m3u_blocks(content):
         else:
             if current_extinf is not None:
                 name = current_extinf.split(",", 1)[1].strip() if "," in current_extinf else ""
+                group = extract_group_title(current_extinf)
                 blocks.append({
                     "extinf": current_extinf,
+                    "group": group,
                     "props": current_props,
                     "url": s,
                     "name": name,
@@ -207,7 +221,6 @@ def main():
     # ১. আগের প্লেলিস্টের blocked ও dead লিংক বাদ দিয়ে সচলগুলো রাখা
     kept_blocks = filter_alive_existing_blocks(existing_blocks)
 
-    # বর্তমান প্লেলিস্টে থাকা সব signature (special সহ কোনো exact link/key যেন ডুপ্লিকেট না হয়)
     active_sigs = {blk["sig"] for blk in kept_blocks}
     seen_urls |= active_sigs
 
@@ -223,7 +236,7 @@ def main():
         if k in rebuilt_counts:
             rebuilt_counts[k] = max(rebuilt_counts[k], v)
 
-    # ২. সোর্স থেকে নতুন MPD+KEY চ্যানেল যোগ করা
+    # ২. সোর্স থেকে নতুন MPD+KEY চ্যানেল যোগ করা (সব গ্রুপ)
     added_count = 0
     for blk in source_blocks:
         if is_blocked_channel(blk["name"]):
@@ -233,7 +246,6 @@ def main():
 
         special = is_special_channel(blk["name"])
 
-        # স্পেশাল চ্যানেলের ক্ষেত্রে শুধু current/active লিংক/key চেক; বাকিসব চ্যানেলের ক্ষেত্রে seen_urls
         if special:
             if blk["sig"] in active_sigs:
                 continue
@@ -257,9 +269,11 @@ def main():
             rebuilt_counts[base_key] = 1
             final_name = base_name
 
-        new_extinf = f"#EXTINF:-1,{final_name}"
+        group_attr = f' group-title="{blk["group"]}"' if blk["group"] else ""
+        new_extinf = f"#EXTINF:-1{group_attr},{final_name}"
         kept_blocks.append({
             "extinf": new_extinf,
+            "group": blk["group"],
             "props": [p for p in blk["props"] if p.startswith("#KODIPROP:")],
             "url": blk["url"],
             "name": final_name,
