@@ -1,4 +1,10 @@
 {
-  "seen_urls": [],
-  "name_counts": {}
+  "seen_urls": [
+    "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0",
+    "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+  ],
+  "name_counts": {
+    "sport 1 de aq": 1,
+    "nova sport cz aq": 1
+  }
 }
