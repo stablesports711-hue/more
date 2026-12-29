@@ -1,27 +1,18 @@
 #EXTM3U
-#EXT-X-VERSION:4
+#EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 
-# --- Set 1: T Sports 01 ---
 #EXT-X-STREAM-INF:BANDWIDTH=590000,RESOLUTION=256x144,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8?q=144p
-#EXT-X-STREAM-INF:BANDWIDTH=1690000,RESOLUTION=1280x720,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8?q=720p
-#EXT-X-STREAM-INF:BANDWIDTH=3190000,RESOLUTION=1920x1080,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8?q=1080p
+https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8
 
-# --- Set 2: T Sports 02 ---
-#EXT-X-STREAM-INF:BANDWIDTH=790000,RESOLUTION=426x240,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8?q=240p
-#EXT-X-STREAM-INF:BANDWIDTH=990000,RESOLUTION=854x480,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8?q=480p
-#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=1920x1080,CODECS="avc1.4d401f,mp4a.40.2"
-https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8?q=1080p
-
-# --- Set 3: Feed 1001 ---
 #EXT-X-STREAM-INF:BANDWIDTH=890000,RESOLUTION=640x360,CODECS="avc1.4d401f,mp4a.40.2"
-http://103.209.196.22:84/feed1001/index.m3u8?q=360p
+https://stm1.flussonicbd.com/01_Tsports_HD/tracks-v1a1/index.m3u8
+
 #EXT-X-STREAM-INF:BANDWIDTH=1500000,RESOLUTION=1280x720,CODECS="avc1.4d401f,mp4a.40.2"
-http://103.209.196.22:84/feed1001/index.m3u8?q=720p
-#EXT-X-STREAM-INF:BANDWIDTH=3500000,RESOLUTION=1920x1080,CODECS="avc1.4d401f,mp4a.40.2"
-http://103.209.196.22:84/feed1001/index.m3u8?q=1080p
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXT-X-STREAM-INF:BANDWIDTH=1690000,RESOLUTION=1280x720,CODECS="avc1.4d401f,mp4a.40.2"
+https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8
+
+#EXT-X-STREAM-INF:BANDWIDTH=2800000,RESOLUTION=1920x1080,CODECS="avc1.4d401f,mp4a.40.2"
+https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8
