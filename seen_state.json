@@ -36,6 +36,7 @@
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d1llpvv8n6/out/v1/0a69cedf167b49b1ac3a353b3421ea15/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=659aee08881789d54ea5a07541378b1d:34011b9b2ed78e46363d882c101293e8",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/en3z3pqje1/out/v1/e3e6ad0bcd814e4dba9a22612f5ec19e/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=d65fb7f38e1edcb22ca846451cdf00d9:9e923c3fefb172643d1adc64bc9a88e1",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ghqyskcweg/out/v1/fc6ec75f996348058859c480f17bf91c/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=f832b074cae6e2f3067daab7e07d7c80:f611e614ea1a4ce6a759c6bb8291ce54",
+    "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=75237e560e9392f5e515f6b002443789:2bb293a9e3f093500afa778031b6ddab",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nmojxnxn6r/out/v1/dcdd39124c7f4ec9ada4a8a4ffe6e53d/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=d2a9398e7d28ef7b98f43ae92f191f5c:f729920101e1a86162fc6730d26e49a5",
@@ -95,12 +96,12 @@
     "sportdigital fussball": 1,
     "fox sports pl": 1,
     "sky sports pl fhd": 1,
-    "sky golf fhd": 1,
     "sky golf alt": 1,
     "fox sports fhd": 1,
     "nba tv fhd": 1,
     "fancode fhd": 1,
     "fox deportes fhd": 1,
-    "fox soccer+ hd": 1
+    "fox soccer+ hd": 1,
+    "sky top event de": 1
   }
 }
