@@ -9,6 +9,7 @@
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+    "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
     "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
@@ -48,6 +49,7 @@
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3",
     "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1/49eeda41feb34437acc4bc25f815b7d1/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=3cb07211c4e4bc2075c4f0c179f92fc7:d9ce82f47cc16935a741791ef565926c",
+    "https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e",
     "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/06szdq8yhc/out/v1/3240baa2038f421eaa80209f6f2fcb48/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=e84f2600ac46dea2f441189f6fc42ffb:1f7a5f063f5b811e0f740e4103ede6ba",
     "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d45718",
     "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4mq3futqw3/out/v1/4a998517421e43f583fb22991d68a5d1/cenc.mpd|#KODIPROP:inputstream.adaptive.license_type=clearkey|#KODIPROP:inputstream.adaptive.license_key=d563deb8534f042cf3e61e91ac13d199:e4f0979bd5c59bca453ae95d86cc8be8",
@@ -102,6 +104,8 @@
     "fancode fhd": 1,
     "fox deportes fhd": 1,
     "fox soccer+ hd": 1,
-    "sky top event de": 1
+    "sky top event de": 1,
+    "fox cricket fhd": 1,
+    "one fight fhd": 1
   }
 }
